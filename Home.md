@@ -1,1 +1,3 @@
-Welcome to the BosyOS wiki!
+# Welcome to the BosyOS wiki!
+[[Koala Is System mascot|KIS]] \
+[[Api for kernel functions|Current-kernel-api]]

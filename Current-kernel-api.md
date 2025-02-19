@@ -1,5 +1,4 @@
 # Current kernel api
-![](https://github.com/Kolya142/BosyOS/blob/main/non-kernel%20files/kis.png?raw=true)
 
 ## Terms
 ![](https://github.com/Kolya142/BosyOS/blob/main/non-kernel%20files/kis_warning.png?raw=true) \
@@ -31,4 +30,16 @@ U0 KDogWatchLog(const String str, Bool panic); // Log using DogWatch
 U0 KDogWatchPStart(U8 id, const String name); // Start DogWatch Profile with name <name> and id <id>
 U0 KDogWatchPTick(U8 id); // Update DogWatch Profile
 U0 KDogWatchPEnd(U8 id); // Stop DogWatch Profile
+```
+
+## SysCall
+```c
+extern Ptr SysCallT[256]; // SysCall callable table
+U0 SysCallSet(Ptr func, U8 addr); // Set SysCall
+U0 SysCallInit(); // Init Syscall (SYSFUNCTION)
+```
+SysCall can be called using this code:
+```asm
+mov al, <syscall id>
+int 0x78
 ```

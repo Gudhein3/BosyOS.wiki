@@ -1,11 +1,11 @@
 # KIS (Koala Is System)
 
-## Why Koala is the BosyOS mascot
+## Why Koala is the BosyOS symbol
 1. BosyOS and Koala are Stability
 2. BosyOS and Koala are Simplicity
 3. BosyOS and Koala are Memes
 
-## Mascot Usage
+## Symbol Usage
 1. Documentation
 
 ## Normal KIS (Fine)

@@ -9,6 +9,9 @@ Requirements:
 6. nasm
 7. space & time. Attempts to build os outside of time can destroy your reality
 
+## Building on mac arm
+[[Building on mac arm|Building-on-mac]]
+
 ## Build
 ```bash
 make kernel # build only kernel

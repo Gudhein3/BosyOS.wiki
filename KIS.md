@@ -8,11 +8,11 @@
 ## Symbol Usage
 1. Documentation
 
-## Normal KIS (Fine)
+## Normal KIS
 ![](https://github.com/Kolya142/BosyOS/blob/main/non-kernel%20files/kis.png?raw=true)
-## Ask KIS (Something Strange)
+## Ask KIS
 ![](https://github.com/Kolya142/BosyOS/blob/main/non-kernel%20files/kis_ask.png?raw=true)
-## Loop KIS (System Loop)
+## Loop KIS
 ![](https://github.com/Kolya142/BosyOS/blob/main/non-kernel%20files/kis_loop.png?raw=true)
-## Warning KIS (Error/Warning)
+## Warning KIS
 ![](https://github.com/Kolya142/BosyOS/blob/main/non-kernel%20files/kis_warning.png?raw=true)

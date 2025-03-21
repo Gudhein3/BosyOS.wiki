@@ -14,7 +14,7 @@
 
 # Useful files
 
-- [syscalls.txt](https://github.com/Kolya142/BosyOS/blob/main/syscallls.txt)
+- [syscalls.mez](https://github.com/Kolya142/BosyOS/blob/main/syscallls.mez)
 - [ascii.txt](https://github.com/Kolya142/BosyOS/blob/main/ascii%2B.txt)
 - [drvs.txt](https://github.com/Kolya142/BosyOS/blob/main/drvs.txt)
 - [aci.txt](https://github.com/Kolya142/BosyOS/blob/main/aci.txt)
